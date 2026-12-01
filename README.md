@@ -64,7 +64,7 @@ We are currently preparing the dataset and code for public release. Stay tuned!
 - **Dataset-related scripts**: Scripts for dataset processing, metric calculation, etc.
   - Dataset viewer released: [tools/dataset_viewer](tools/dataset_viewer)
   - Metric evaluation code released: [metrics](metrics)
-- **Experiment code**: Code for model training and evaluation. (TODO)
+- **Attention-alignment training and evaluation** (Section 6, Table 4): [data preparation, training, evaluation, and corrected results](training/attention_alignment/README.md).
 
 
 ## 📝 Citation

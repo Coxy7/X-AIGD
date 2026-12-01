@@ -1,0 +1,6 @@
+{
+  "repository": "https://github.com/facebookresearch/dinov2",
+  "revision": "4d83ffd4f4b39df112cef7ed7833de7ebf3a202e",
+  "license": "LICENSE",
+  "modified_files": ["dinov2/layers/attention.py"]
+}
